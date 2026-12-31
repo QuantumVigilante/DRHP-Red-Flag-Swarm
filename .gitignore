@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Raw SEBI PDFs (often 10MB-80MB each; keep out of git)
+raw_pdfs/*.pdf
+
+# Vendored repo & local large run caches
+vendor/
+
+# Node / Vite
+web/node_modules/
+web/dist/
+.vercel/

@@ -1,0 +1,17 @@
+{
+  "returncode": 2,
+  "elapsedSeconds": 0.18,
+  "model": "gemini-2.5-flash",
+  "maxIterations": 8,
+  "blackboardFound": false,
+  "commandPreview": [
+    "C:\\Users\\Shubham\\Downloads\\drhp-redflag-swarm-v2\\drhp-redflag-swarm-v2\\.venv\\Scripts\\irys.EXE",
+    "run",
+    "--docs",
+    "C:\\Users\\Shubham\\Downloads\\drhp-redflag-swarm-v2\\drhp-redflag-swarm-v2\\runs\\straive_drhp_pdf\\chapters",
+    "--task-file",
+    "C:\\Users\\Shubham\\Downloads\\drhp-redflag-swarm-v2\\drhp-redflag-swarm-v2\\tasks\\sebi_icdr_10point_rubric.md",
+    "--output",
+    "C:\\Users\\Shubham\\Downloads\\drhp-redflag-swarm-v2\\drhp-redflag-swarm-v2\\runs\\straive_drhp_pdf\\swarm"
+  ]
+}

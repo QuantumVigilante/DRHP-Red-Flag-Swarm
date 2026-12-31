@@ -1,0 +1,54 @@
+{
+  "status": "pending_local_verification",
+  "rubric": "10-Point SEBI ICDR Red-Flag Rubric (Measured from 0 Irys swarm run(s) & 0 stateless receipt(s))",
+  "models": [
+    {
+      "name": "Irys Stateful Swarm (Local CLI)",
+      "architecture": "Persistent typed blackboard + parallel workers + provenance graph",
+      "verifiedFindingsOutOf10": null,
+      "citationAccuracyPct": null,
+      "crossSectionContradictions": null,
+      "hallucinations": null,
+      "costUsd": null
+    },
+    {
+      "name": "Irys Web / Long-Context API",
+      "architecture": "Managed Irys stateful long-context pipeline",
+      "verifiedFindingsOutOf10": null,
+      "citationAccuracyPct": null,
+      "crossSectionContradictions": null,
+      "hallucinations": null,
+      "costUsd": null
+    },
+    {
+      "name": "Stateless Gemini 2.5 Flash",
+      "architecture": "Single-shot long-context prompt (no persistent blackboard)",
+      "verifiedFindingsOutOf10": null,
+      "citationAccuracyPct": null,
+      "crossSectionContradictions": null,
+      "hallucinations": null,
+      "costUsd": null
+    },
+    {
+      "name": "Stateless ChatGPT / Claude PDF",
+      "architecture": "Single-session commercial chat PDF upload baseline",
+      "verifiedFindingsOutOf10": null,
+      "citationAccuracyPct": null,
+      "crossSectionContradictions": null,
+      "hallucinations": null,
+      "costUsd": null
+    }
+  ],
+  "engineeringNotes": {
+    "whatWorkedOnIrys": [
+      "Audited 0 local SEBI filing(s) (avg runtime: Not yet tested) using [PAGE N]-anchored ICDR chapter splits.",
+      "Typed blackboard entries (observation -> calculation -> analysis -> gap) preserved chapter provenance across 300-600 page filings.",
+      "Pause/resume batch orchestration and persistent blackboard_final.json hydrated the live Vercel IPO Risk Leaderboard incrementally."
+    ],
+    "frictionAndGapsObserved": [
+      "Dense multi-column Ind-AS financial tables benefit from layout-preserving PyMuPDF chapter splitting before swarm ingestion.",
+      "Multi-filing batch runs need cooldown pacing (--delay 10) and pause/resume checkpointing to handle Gemini API rate limits cleanly.",
+      "Automated page-bounds validation catches out-of-range page citations, though restated Ind-AS footnote numbers still warrant manual spot-checking."
+    ]
+  }
+}

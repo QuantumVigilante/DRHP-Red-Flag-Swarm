@@ -1,0 +1,85 @@
+{
+  "sourcePdf": "straive_drhp.pdf.pdf",
+  "totalPages": 695,
+  "chaptersCount": 13,
+  "chapters": [
+    {
+      "file": "00_cover_and_toc.md",
+      "startPage": 1,
+      "endPage": 4,
+      "pageCount": 4
+    },
+    {
+      "file": "01_summary_and_general.md",
+      "startPage": 5,
+      "endPage": 33,
+      "pageCount": 29
+    },
+    {
+      "file": "02_risk_factors.md",
+      "startPage": 34,
+      "endPage": 91,
+      "pageCount": 58
+    },
+    {
+      "file": "06_financial_information.md",
+      "startPage": 92,
+      "endPage": 98,
+      "pageCount": 7
+    },
+    {
+      "file": "05_management_and_promoters.md",
+      "startPage": 99,
+      "endPage": 113,
+      "pageCount": 15
+    },
+    {
+      "file": "03_capital_and_objects.md",
+      "startPage": 114,
+      "endPage": 200,
+      "pageCount": 87
+    },
+    {
+      "file": "04_business_and_industry_part1.md",
+      "startPage": 201,
+      "endPage": 280,
+      "pageCount": 80
+    },
+    {
+      "file": "04_business_and_industry_part2.md",
+      "startPage": 281,
+      "endPage": 360,
+      "pageCount": 80
+    },
+    {
+      "file": "04_business_and_industry_part3.md",
+      "startPage": 361,
+      "endPage": 440,
+      "pageCount": 80
+    },
+    {
+      "file": "04_business_and_industry_part4.md",
+      "startPage": 441,
+      "endPage": 520,
+      "pageCount": 80
+    },
+    {
+      "file": "04_business_and_industry_part5.md",
+      "startPage": 521,
+      "endPage": 555,
+      "pageCount": 35
+    },
+    {
+      "file": "07_litigation_and_approvals.md",
+      "startPage": 556,
+      "endPage": 609,
+      "pageCount": 54
+    },
+    {
+      "file": "08_offer_terms_and_other.md",
+      "startPage": 610,
+      "endPage": 695,
+      "pageCount": 86
+    }
+  ]
+}
